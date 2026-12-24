@@ -73,5 +73,5 @@ npx shadcn add dialog
 ## 알아둘 점
 
 - `cacheComponents`가 켜져 있습니다. 요청 시점 데이터(`cookies()`, `headers()` 등)나 `new Date()`를 쓰는 부분은 `<Suspense>` 또는 `use cache` 처리가 필요합니다.
-- 사이드바의 접힘 상태는 새로고침하면 초기화됩니다. 서버에서 쿠키를 읽지 않아 모든 페이지가 정적으로 생성됩니다.
+- 사이드바의 접힘 상태는 쿠키에 저장되고, 첫 화면이 그려지기 전에 브라우저에서 복원됩니다. 서버에서 쿠키를 읽지 않아 모든 페이지가 정적으로 생성됩니다.
 - Next.js 문서는 `node_modules/next/dist/docs/`에 있습니다.
